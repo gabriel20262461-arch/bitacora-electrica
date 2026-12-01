@@ -8,8 +8,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bitácora">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icono-192.png">
-<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" type="image/png" href="logo-192.png">
+<link rel="apple-touch-icon" href="logo-180.png">
 <title>Bitácora Eléctrica</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <style>
@@ -43,6 +43,8 @@ h1 { font-size: 26px } h2 { font-size: 23px } h3 { font-size: 18px }
 
 .cabecera { background: var(--panel); border-bottom: 1px solid var(--linea) }
 .cabecera .marco { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding-block: 14px 0 }
+.con-logo { display: flex; align-items: center; gap: 12px; min-width: 0 }
+.con-logo img { flex: none }
 .mes { display: flex; align-items: center; gap: 6px }
 .mes b { min-width: 9.5em; text-align: center; font-size: 16px }
 nav { display: flex; flex-wrap: wrap; gap: 0 4px; flex-basis: 100% }
@@ -142,7 +144,7 @@ dialog form { display: grid; gap: 16px }
 <body>
 
 <header class="cabecera"><div class="marco">
-  <h1>Bitácora Eléctrica</h1>
+  <div class="con-logo"><img src="logo-192.png" alt="Reportes Mensuales, Mantenimiento Eléctrico" width="64" height="64"><h1>Bitácora Eléctrica</h1></div>
   <div class="mes" role="group" aria-label="Mes">
     <button class="chico" id="mes-antes" aria-label="Mes anterior">‹</button><b id="mes-nombre" aria-live="polite"></b><button class="chico" id="mes-despues" aria-label="Mes siguiente">›</button>
   </div>

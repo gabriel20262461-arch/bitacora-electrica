@@ -1,10 +1,10 @@
 // Guarda los archivos de la app para abrirla sin internet. No guarda ni envía tus datos.
 // IMPORTANTE: cada vez que cambies un archivo de la app, sube este número (1, 2, 3…). Si no, el celular seguirá usando la versión anterior.
-const VERSION = 1;
+const VERSION = 2;
 
 const PREFIJO = 'bitacora-electrica-app-', CACHE = PREFIJO + VERSION;
 const JSZIP = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
-const ARCHIVOS = ["index.html","local.js","logica.js","maestro.js","pptx.js","graficos.js","informe.js","app.js","instalar.js","manifest.webmanifest","icono-180.png","icono-192.png","icono-512.png"];
+const ARCHIVOS = ["index.html","local.js","logica.js","maestro.js","pptx.js","graficos.js","informe.js","app.js","instalar.js","manifest.webmanifest","logo-180.png","logo-192.png","logo-512.png","logo-redondo-512.png"];
 const direccion = f => new URL(f, self.registration.scope).href;
 
 // La versión nueva se activa solo si se descargaron todos sus archivos
